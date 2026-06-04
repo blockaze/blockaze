@@ -1,64 +1,72 @@
 <div align="center">
 
-  <!-- Анимированный баннер -->
-  <img src="https://github.com/Vaydy/Vaydy/assets/XXXXXX/your-banner.gif" width="100%" alt="Animated Banner"/>
+<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=blockaze.blockaze" />
 
-  <h1>Привет, я Vaydy! 👋</h1>
+<img src="https://tenor.com/uk/view/new-game-mozuku-anime-hello-hi-gif-17250999.gif" width="280" />
 
-  <!-- Анимированный текст (Typing SVG) -->
-  [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Full+Stack+Developer;PHP+%7C+Laravel;Люблю+чистый+код;и+красивые+приложения;Always+learning!&font=Fira%20Code&center=true&vCenter=true&width=600&height=80&color=00FF9F)](https://git.io/typing-svg)
+<h2>Привіт! Мене звати Vadym (Blockaze) 👋</h2>
+
+<img src="https://media.tenor.com/28mUekwjEMsAAAAC/himouto-umaru-chan-umaru.gif" width="300" />
 
 </div>
 
----
-
-### 👨‍💻 Обо мне
+<hr>
 
 <div align="center">
-  <img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="300" alt="Coding GIF"/>
+  🔭 Зараз працюю над створенням крутого портфоліо<br>
+  📖 Вивчаю: <strong>HTML, CSS, JavaScript, React, Laravel, Docker</strong>
 </div>
 
-- 🔭 Сейчас активно развиваю свои проекты
-- 🌱 Изучаю: **Laravel 11, FilamentPHP, Livewire, Docker, Redis**
-- 💡 Цель: стать сильным Full Stack разработчиком
-- 🎯 Люблю создавать удобные и быстрые веб-приложения
+<hr>
 
----
-
-### 🛠 Технологии
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-
----
-
-### 🔥 В процессе работы
+<h2 align="center">🫶 Зв'яжіться зі мною 🫶</h2>
 
 <div align="center">
-  <img src="https://media.giphy.com/media/Y4z5z8Y8z8z8z8z8z/giphy.gif" width="400" alt="Working GIF"/> <!-- Замени на нормальную гифку -->
+  <img src="https://tenor.com/uk/view/himouto-umaru-chan-smile-happy-anime-gif-9869247.gif" width="280" />
+</div>
+
+<div align="center">
+  <a href="mailto:moskvavadym@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
+  </a>
+  <a href="https://www.instagram.com/flickerluna/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://stackoverflow.com/users/22173418/avksom" target="_blank">
+    <img src="https://img.shields.io/badge/Stack%20Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white" />
+  </a>
+  <a href="https://twitter.com/lilvaydy" target="_blank">
+    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
+  </a>
+</div>
+
+<hr>
+
+<h2 align="center">🛠 Мови та інструменти</h2>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=linux,nodejs,github,py,javascript,html,css,git,neovim,php,laravel,docker" />
+</div>
+
+<br>
+
+<hr>
+
+<h2 align="center">🔥 Статистика 🔥</h2>
+
+<div align="center">
+  <img width="390" src="https://streak-stats.demolab.com?user=blockaze&theme=react&border_radius=10" />
+  <img width="390" src="https://github-readme-stats.vercel.app/api?username=blockaze&count_private=true&include_all_commits=true&show_icons=true&title_color=007bff&text_color=e7e7e7&icon_color=007bff&bg_color=171c28" />
   <br>
-  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="300" alt="Rocket"/>
+  <img width="390" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=blockaze&langs_count=8&layout=compact&theme=react&border_radius=10" />
 </div>
 
----
+<hr>
 
-### 📊 Моя статистика
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=**blockaze**&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=**blockaze**&layout=compact&theme=tokyonight)
-
----
-
-### 📫 Как со мной связаться
-
-- **Telegram:** `@твой_ник`
-- **Email:** `твой@email.com`
-
----
+<h2 align="center">Дякую, що завітали! ✨</h2>
 
 <div align="center">
-  <strong>Спасибо за визит! Давай создавать крутые проекты вместе ✨</strong>
+  <img src="https://media.tenor.com/qRFgrVQGgYMAAAAC/misha-uchinomaidgauzasugiru.gif" width="300" />
 </div>
+
+<hr>
